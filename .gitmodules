@@ -1,0 +1,9 @@
+[submodule "KaSunwai_Backend"]
+	path = KaSunwai_Backend
+	url = https://github.com/KODOVERS/KaSunwai_Backend.git
+[submodule "KaSunwai_Frontend"]
+	path = KaSunwai_Frontend
+	url = https://github.com/KODOVERS/KaSunwai_Frontend.git
+[submodule "KaSunwai_EmbeddingService"]
+	path = KaSunwai_EmbeddingService
+	url = https://github.com/KODOVERS/KaSunwai_EmbeddingService.git

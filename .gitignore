@@ -1,0 +1,56 @@
+# Andromity
+.andromity/
+
+# Environment secrets and credentials
+.env
+.env.*
+!.env.example
+.env*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# SSL Certificates & Private Keys
+cert/
+*.pem
+*.key
+*.crt
+
+# Go build artifacts and binaries
+/server
+/api
+/kasunwai-backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependencies & Next.js build output
+node_modules/
+/.pnp
+.pnp.js
+.next/
+out/
+build/
+dist/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Project report
+reports/
