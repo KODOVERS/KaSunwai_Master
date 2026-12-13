@@ -4,6 +4,10 @@
 [submodule "KaSunwai_Frontend"]
 	path = KaSunwai_Frontend
 	url = https://github.com/KODOVERS/KaSunwai_Frontend.git
-[submodule "KaSunwai_EmbeddingService"]
-	path = KaSunwai_EmbeddingService
-	url = https://github.com/KODOVERS/KaSunwai_EmbeddingService.git
+[submodule "KaSunwai_OCR"]
+	path = KaSunwai_OCR
+	url = https://github.com/KODOVERS/KaSunwai_OCR.git
+[submodule "KaSunwai_MobileApp"]
+	path = nehu-reporting
+	url = https://github.com/markstone111/nehu-reporting.git
+
